@@ -1,7 +1,7 @@
 # Wanted Launcher - starea aplicatiilor (ok = functional, mnt = mentenanta)
 # Poti edita si de mana. '*=mnt' pune toate aplicatiile in mentenanta.
-injector.exe=mnt
-kd2.exe=mnt
-RobRunPort.exe=mnt
-MAP-DRIVER.bat=mnt
-START.bat=mnt
+injector.exe=ok
+kd2.exe=ok
+RobRunPort.exe=ok
+MAP-DRIVER.bat=ok
+START.bat=ok
