@@ -1,5 +1,5 @@
 # Wanted Launcher - starea aplicatiilor (ok = functional, mnt = mentenanta)
-injector.exe=ok
+injector.exe=mnt
 kd2.exe=ok
 RobRunPort.exe=ok
 MAP-DRIVER.bat=ok
