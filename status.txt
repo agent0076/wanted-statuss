@@ -1,4 +1,5 @@
 # Wanted Launcher - starea aplicatiilor (ok = functional, mnt = mentenanta)
+*=mnt
 injector.exe=ok
 kd2.exe=ok
 RobRunPort.exe=ok
