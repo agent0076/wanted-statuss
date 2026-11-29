@@ -3,4 +3,4 @@ injector.exe=mnt
 kd2.exe=mnt
 RobRunPort.exe=mnt
 MAP-DRIVER.bat=mnt
-START.bat=mnt
+START.bat=ok
